@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>IPL Auction 2025 – Full‑Stack</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <img src="assets/logo.png" class="logo" alt="IPL" />
+    <h1>🏏 IPL Auction 2025</h1>
+  </header>
+  <main>
+    <section id="team-setup">
+      <h2>Create Your Team</h2>
+      <input type="text" id="team-name" placeholder="Team Name" />
+      <input type="number" id="team-budget" placeholder="Budget (₹)" value="100000000" />
+      <button id="create-team">Create</button>
+      <p id="team-status"></p>
+    </section>
+
+    <section id="auction" class="hidden">
+      <h2>Live Auction</h2>
+      <div id="player-card"></div>
+      <div class="bid-controls">
+        <input type="number" id="bid-amount" placeholder="Your bid (₹)" />
+        <button id="place-bid">Place Bid</button>
+        <button id="finalize">Finalize Sale</button>
+      </div>
+      <div id="bids"></div>
+      <div id="team-info"></div>
+    </section>
+  </main>
+  <footer><p>Local demo – backend: http://127.0.0.1:8000</p></footer>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
